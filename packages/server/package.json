@@ -21,7 +21,7 @@
     "@oneclient/backend": "workspace:*",
     "@oneclient/plugin-api": "workspace:*",
     "@oneclient/workbench": "workspace:*",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
